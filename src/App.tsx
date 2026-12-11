@@ -4,16 +4,16 @@ import UserForm from './components/UserForm';
 import Users from './components/Users';
 
 const App = () => {
-  const [users] = useState<User[]>([
+  const [users, setUsers] = useState<User[]>([
     {
-      id: 1,
+      id: '1',
       name: 'Эмирлан',
       email: 'emirlanBestSupport@example.com',
       role: 'editor',
       active: true,
     },
     {
-      id: 2,
+      id: '2',
       name: 'Bekzat',
       email: 'bekzatStudentFromAttractor@example.com',
       role: 'user',
@@ -21,20 +21,22 @@ const App = () => {
     },
   ]);
 
+  const [users,setUsers] = useState<User[]>([]);
+
   return (
       <main className="app">
         <h1>Управление пользователями</h1>
 
         <div className="columns">
-          <section className="panel">
+          <div className="panel">
             <h2>Новый пользователь</h2>
-            <UserForm />
-          </section>
+            <UserForm onAddUser={(user: User) => setUsers([...users, user])} />
+          </div>
 
-          <section className="panel">
+          <div className="panel">
             <h2>Пользователи</h2>
             <Users users={users} />
-          </section>
+          </div>
         </div>
       </main>
   );
