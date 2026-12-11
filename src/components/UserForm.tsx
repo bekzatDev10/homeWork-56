@@ -1,5 +1,3 @@
-
-
 const UserForm = () => {
     return (
         <>
@@ -20,7 +18,6 @@ const UserForm = () => {
                         id="role"
                         name="role"
                         className="form-select"
-                        onChange={(event) => setRole(event.target.value as UserRole)}
                     >
                         <option value="user">Пользователь</option>
                         <option value="editor">Редактор</option>

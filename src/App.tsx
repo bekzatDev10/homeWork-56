@@ -1,5 +1,6 @@
 import './App.css'
 import './components/UserForm.tsx'
+import UserForm from "./components/UserForm.tsx";
 
 const App = () => {
   return (
@@ -12,6 +13,7 @@ const App = () => {
           <div className="row g-4">
             <section className="col-12 col-md-5">
               <h2 className="h4">Новый пользователь</h2>
+              <UserForm />
             </section>
 
             <section className="col-12 col-md-7">
