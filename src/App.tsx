@@ -21,8 +21,6 @@ const App = () => {
     },
   ]);
 
-  const [users,setUsers] = useState<User[]>([]);
-
   return (
       <main className="app">
         <h1>Управление пользователями</h1>
@@ -30,7 +28,7 @@ const App = () => {
         <div className="columns">
           <div className="panel">
             <h2>Новый пользователь</h2>
-            <UserForm onAddUser={(user: User) => setUsers([...users, user])} />
+            <UserForm onAddUser={(user) => setUsers([...users, user])} />
           </div>
 
           <div className="panel">
